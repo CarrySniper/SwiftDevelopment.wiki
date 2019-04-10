@@ -4,6 +4,9 @@ Welcome to the SwiftDemo wiki!<br>
 
 **请根据日期编号查找对应说明页**
 
+## 学习用法
+[代理协议Protocol](https://github.com/cjq002/SwiftDemo/wiki/用法-代理协议Protocol)
+
 ## 制作自定义基类：
 * CLBaseCollectView：
 * CLBaseCollectionViewCell
