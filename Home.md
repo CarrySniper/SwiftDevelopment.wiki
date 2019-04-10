@@ -23,7 +23,7 @@ Welcome to the SwiftDemo wiki!<br>
 * CLLoadingView.swift：加载HUD层，1、菊花加载，2、环形进度加载
 * CLToastView.swift：仿安卓Toast提示层
 * CLVerificationCodeButton.swift：获取验证码倒计时按钮
-* UIScrollView+CLEmtpyView.swift：扩展空数据展示图[Wiki]()
+* UIScrollView+CLEmtpyView.swift：扩展空数据展示图[Wiki](https://github.com/cjq002/SwiftDemo/wiki/功能-没有数据时显示视图)
 
 ## 扩展类Extensions
 ### 1、UIKit
