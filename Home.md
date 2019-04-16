@@ -7,6 +7,7 @@ Welcome to the SwiftDemo wiki!<br>
 ## 学习用法
 [代理协议Protocol](https://github.com/cjq002/SwiftDemo/wiki/用法-代理协议Protocol) <br>
 [闭包Block](https://github.com/cjq002/SwiftDemo/wiki/Block闭包使用)
+[调度组DispatchGroup](https://github.com/cjq002/SwiftDemo/wiki/用法-DispatchGroup)
 
 ## 制作自定义基类：
 * CLBaseCollectView：
