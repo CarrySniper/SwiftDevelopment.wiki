@@ -1,22 +1,18 @@
 Welcome to the SwiftDemo wiki!<br>
 
-尴尬，这页删除不了(^o^)<br>
-
-**请根据日期编号查找对应说明页**
-
 ## 学习用法
 [代理协议Protocol](https://github.com/cjq002/SwiftDemo/wiki/用法-代理协议Protocol) <br>
 [闭包Block](https://github.com/cjq002/SwiftDemo/wiki/Block闭包使用)
 [调度组DispatchGroup](https://github.com/cjq002/SwiftDemo/wiki/用法-DispatchGroup)
 
 ## 制作自定义基类：
-* CLBaseCollectView：
+* CLBaseCollectView
 * CLBaseCollectionViewCell
-* CLBaseTableView：
+* CLBaseTableView
 * CLBaseTableViewCell
 * CLBaseTextView：扩展占位符属性placeholder和placeholderColor
-* CLBaseModel
-* CLBaseViewModel
+* CLBaseModel：利用OC版YYModel实现模型转换等功能
+* CLBaseViewModel：处理数据交互和显示之间的关系
 * CLBaseViewController
 * CLBaseHomeViewController
 * CLBaseNavigationController
