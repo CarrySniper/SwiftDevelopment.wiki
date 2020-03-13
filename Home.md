@@ -1,9 +1,9 @@
-Welcome to the SwiftDemo wiki!<br>
+Welcome to the SwiftDevelopment wiki!<br>
 
 ## 学习用法
-[代理协议Protocol](https://github.com/CarrySniper/SwiftDemo/wiki/用法-代理协议Protocol) <br>
-[闭包Block](https://github.com/CarrySniper/SwiftDemo/wiki/Block闭包使用)
-[调度组DispatchGroup](https://github.com/CarrySniper/SwiftDemo/wiki/用法-DispatchGroup)
+[代理协议Protocol](https://github.com/CarrySniper/SwiftDevelopment/wiki/用法-代理协议Protocol) <br>
+[闭包Block](https://github.com/CarrySniper/SwiftDevelopment/wiki/Block闭包使用)
+[调度组DispatchGroup](https://github.com/CarrySniper/SwiftDevelopment/wiki/用法-DispatchGroup)
 
 ## 制作自定义基类：
 * CLBaseCollectView
@@ -21,7 +21,7 @@ Welcome to the SwiftDemo wiki!<br>
 * CLLoadingView.swift：加载HUD层，1、菊花加载，2、环形进度加载
 * CLToastView.swift：仿安卓Toast提示层
 * CLVerificationCodeButton.swift：获取验证码倒计时按钮
-* UIScrollView+CLEmtpyView.swift：扩展空数据展示图[Wiki](https://github.com/CarrySniper/SwiftDemo/wiki/功能-没有数据时显示视图)
+* UIScrollView+CLEmtpyView.swift：扩展空数据展示图[Wiki](https://github.com/CarrySniper/SwiftDevelopment/wiki/功能-没有数据时显示视图)
 
 ## 扩展类Extensions
 ### 1、UIKit
