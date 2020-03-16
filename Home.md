@@ -1,9 +1,10 @@
 Welcome to the SwiftDevelopment wiki!<br>
 
 ## 学习用法
+[配置类Config.swift](https://github.com/CarrySniper/SwiftDevelopment/wiki/Config.swift-配置类) <br>
 [代理协议Protocol](https://github.com/CarrySniper/SwiftDevelopment/wiki/用法-代理协议Protocol) <br>
-[闭包Block](https://github.com/CarrySniper/SwiftDevelopment/wiki/Block闭包使用)
-[调度组DispatchGroup](https://github.com/CarrySniper/SwiftDevelopment/wiki/用法-DispatchGroup)
+[闭包Block](https://github.com/CarrySniper/SwiftDevelopment/wiki/Block闭包使用) <br>
+[调度组DispatchGroup](https://github.com/CarrySniper/SwiftDevelopment/wiki/用法-DispatchGroup) <br>
 
 ## 重写公共类：
 * CLNavigationController
