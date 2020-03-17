@@ -8,6 +8,9 @@ Welcome to the SwiftDevelopment wiki!<br>
 [蘑菇街路由MGJRouter_Swift](https://github.com/CarrySniper/SwiftDevelopment/wiki/MGJRouter_Swift蘑菇街路由) <br>
 [导航栏设置](https://github.com/CarrySniper/SwiftDevelopment/wiki/导航栏设置) <br>
 
+## 功能技巧
+[字符串生成类](https://github.com/CarrySniper/SwiftDevelopment/wiki/功能-字符串生成类) <br>
+
 ## 重写公共类：
 * CLNavigationController
 * CLTabBarController
