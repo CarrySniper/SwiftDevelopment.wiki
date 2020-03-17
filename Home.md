@@ -5,7 +5,7 @@ Welcome to the SwiftDevelopment wiki!<br>
 [代理协议Protocol](https://github.com/CarrySniper/SwiftDevelopment/wiki/用法-代理协议Protocol) <br>
 [闭包Block](https://github.com/CarrySniper/SwiftDevelopment/wiki/Block闭包使用) <br>
 [调度组DispatchGroup](https://github.com/CarrySniper/SwiftDevelopment/wiki/用法-DispatchGroup) <br>
-[蘑菇街路由MGJRouter_Swift]() <br>
+[蘑菇街路由MGJRouter_Swift](https://github.com/CarrySniper/SwiftDevelopment/wiki/MGJRouter_Swift蘑菇街路由) <br>
 ## 重写公共类：
 * CLNavigationController
 * CLTabBarController
